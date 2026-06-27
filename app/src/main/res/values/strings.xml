@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">冷链物流</string>
+
+    <string-array name="time_range_options">
+        <item>最近一小时</item>
+        <item>最近一天</item>
+        <item>最近一周</item>
+    </string-array>
+</resources>
